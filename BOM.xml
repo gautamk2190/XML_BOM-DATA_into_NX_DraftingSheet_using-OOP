@@ -1,0 +1,92 @@
+<partlist>
+    <item>
+        <S.no.>1</S.no.>
+        <PartName>Brake Disc</PartName>
+        <PartNumber>BD-101</PartNumber>
+        <Material>Cast Iron (G3000)</Material>
+        <Quantity>2</Quantity>
+        <Description>Vented disc, Ø280 mm</Description>
+        <Remark>Heat treated</Remark>
+    </item>
+
+    <item>
+        <S.no.>2</S.no.>
+        <PartName>Brake Caliper</PartName>
+        <PartNumber>BC-202</PartNumber>
+        <Material>Aluminum Alloy</Material>
+        <Quantity>2</Quantity>
+        <Description>Dual piston, floating type</Description>
+        <Remark>Powder coated</Remark>
+    </item>
+
+    <item>
+        <S.no.>3</S.no.>
+        <PartName>Brake Pads (Set)</PartName>
+        <PartNumber>BP-303</PartNumber>
+        <Material>Composite Material</Material>
+        <Quantity>2 set</Quantity>
+        <Description>Front pads with wear sensor</Description>
+        <Remark>Low dust formula</Remark>
+    </item>
+
+    <item>
+        <S.no.>4</S.no.>
+        <PartName>Caliper Mount Bracket</PartName>
+        <PartNumber>MB-011</PartNumber>
+        <Material>Cast Iron</Material>
+        <Quantity>2</Quantity>
+        <Description>Mount for brake caliper</Description>
+        <Remark>Includes guide pins</Remark>
+    </item>
+
+    <item>
+        <S.no.>5</S.no.>
+        <PartName>Caliper Guide Pin</PartName>
+        <PartNumber>GP-204</PartNumber>
+        <Material>Steel (4140)</Material>
+        <Quantity>4</Quantity>
+        <Description>Ø12 x 85 mm</Description>
+        <Remark>With rubber boots</Remark>
+    </item>
+
+    <item>
+        <S.no.>6</S.no.>
+        <PartName>Guide Pin Boot</PartName>
+        <PartNumber>GB-103</PartNumber>
+        <Material>EPDM Rubber</Material>
+        <Quantity>4</Quantity>
+        <Description>Dust protection for guide pins</Description>
+        <Remark>UV resistant</Remark>
+    </item>
+
+    <item>
+        <S.no.>7</S.no.>
+        <PartName>Anti-Rattle Clip</PartName>
+        <PartNumber>ARC-502</PartNumber>
+        <Material>Stainless Steel</Material>
+        <Quantity>4</Quantity>
+        <Description>Reduces brake noise</Description>
+        <Remark>Spring steel</Remark>
+    </item>
+
+    <item>
+        <S.no.>8</S.no.>
+        <PartName>Brake Pad Retainer Spring</PartName>
+        <PartNumber>BRS-212</PartNumber>
+        <Material>Spring Steel</Material>
+        <Quantity>4</Quantity>
+        <Description>Holds pads in position</Description>
+        <Remark>Heat treated</Remark>
+    </item>
+
+    <item>
+        <S.no.>9</S.no.>
+        <PartName>Caliper Bolt</PartName>
+        <PartNumber>CB-010</PartNumber>
+        <Material>Steel (10.9)</Material>
+        <Quantity>4</Quantity>
+        <Description>M12 x 1.5 x 35 mm</Description>
+        <Remark>Zinc plated</Remark>
+    </item>
+
+</partlist>
